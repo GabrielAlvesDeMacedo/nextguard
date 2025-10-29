@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextGuard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">NEXTGUARD</div>
+        <nav>
+            <a href="#funcoes">QUEM SOMOS</a>
+            <a href="#especificacoes">SERVIÇOS</a>
+            <a href="#depoimentos">NOSSA EQUIPE</a>
+            <a class="btn-agende" href="#agendamento">AGENDE</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="hero">
+            <img class="image-bg" src="img/imagembanner.jpg"></img>
+            <h1 class="title-hero"><strong>N E X T G U A R D</strong></h1>
+            <h3 class="subtitle-hero">
+                <strong>Segurança e inovação que protegem o seu patrimônio.</strong>
+            </h3>
+            <a class="btn-agende" href="#agendamento">QUERO UMA DEMONSTRAÇÃO</a>
+        </section>
+
+        <section id="funcoes">
+            <h2 class="text-title">
+                Nossa Origem
+            </h2>
+            <h3 class="text-sub">
+                Fundada em 2025, a NextGuard nasceu com a missão de proteger o que é mais importante: o seu patrimônio.
+            </h3>
+            <p class="text-p">
+                Somos uma empresa especializada em segurança patrimonial, atuando com reforma e modernização de estruturas físicas para garantir proteção real a residências, comércios e indústrias. 
+                Com equipe técnica qualificada, oferecemos soluções sob medida para aprimorar o nível de segurança e eficiência de cada local.
+            </p>
+        </section>
+
+        <section class="funcoes-drone" id="especificacoes">
+            <div class="box-funcoes">
+                <div>
+                    <h3>Avaliação de risco do local</h3>
+                </div>
+                <div>
+                    <h3>Reforço de muros, portões e fechaduras</h3>
+                </div>
+                <div>
+                    <h3>Instalação de câmeras e alarmes</h3>
+                </div>
+                <div>
+                    <h3>Controle de acesso eletrônico</h3>
+                </div>
+                <div>
+                    <h3>Consultoria em segurança</h3>
+                </div>
+                <div>
+                    <h3>E muito mais...</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="depoimentos-drone" id="depoimentos">
+            <h1>Nossa Equipe</h1>
+            <div class="depoimentos-bg">
+                <div class="carousel-container">
+                    <button class="carousel-btn prev">&#10094;</button>
+
+                    <div class="carousel-slide active">
+                        <img src="img/ruan.jpeg" alt="Funcionário 1" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>Ruan Vinicius</h2>
+                            <p>CEO</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/valentina.jpeg" alt="Funcionário 2" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>Valentina Arruda</h2>
+                            <p>Marketing</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/emanuel.jpeg" alt="Funcionário 3" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>Emanuel Henrique</h2>
+                            <p>Marketing</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/richard.jpeg" alt="Funcionário 5" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>Richard Rodrigues</h2>
+                            <p>Recursos Humanos</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/gustavo.jpeg" alt="Funcionário 6" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>Gustavo Oller</h2>
+                            <p>Recursos Humanos</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/joao.jpeg" alt="Funcionário 7" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>João Lucas</h2>
+                            <p>Financeiro</p>
+                        </div>
+                    </div>
+
+                    <div class="carousel-slide">
+                        <img src="img/gabriel.jpeg" alt="Funcionário 7" class="depoimentos-foto" />
+                        <div class="depoimentos-texto">
+                            <h2>Gabriel Mattos</h2>
+                            <p>Financeiro</p>
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn next">&#10095;</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="agendamento-drone" id="agendamento">
+            <div class="agendamento-content">
+                <div class="agendamento-info">
+                    <h2>🎯 Suporte</h2>
+                    <h3>Nossa equipe técnica te responde na hora!</h3>
+                    <p>Telefone: (15) 99695-0065<br> Instagram: @nextguard <br>📍 Atendemos todo o Brasil!.</p>
+                </div>
+                <form class="agendamento-form">
+                    <label>Nome:<input type="text" placeholder="Seu Nome"></label>
+                    <label>Celular:<input type="text" placeholder="(00) 00000-0000"></label>
+                    <label>Email:<input type="email" placeholder="exemplo@gmail.com"></label>
+                    <button type="submit" class="btn-agende">AGENDAR UMA DEMONSTRAÇÃO</button>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div">
+            &copy; 2025 NextGuard. Todos os direitos reservados.
+        </div>
+    </footer>
+    <script>
+        const slides = document.querySelectorAll('.carousel-slide');
+        const prevBtn = document.querySelector('.prev');
+        const nextBtn = document.querySelector('.next');
+        let currentIndex = 0;
+
+
+        function showSlide(index) {
+        slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === index);
+        });
+        }
+
+
+        prevBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex === 0) ? slides.length - 1 : currentIndex - 1;
+        showSlide(currentIndex);
+        });
+
+
+        nextBtn.addEventListener('click', () => {
+        currentIndex = (currentIndex === slides.length - 1) ? 0 : currentIndex + 1;
+        showSlide(currentIndex);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,506 @@
+/* Importação da fonte */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+/* Variáveis */
+:root {
+    --cor-fundo: #000;
+    --cor-texto: #fff;
+    --cor-secundaria: #181818;
+    --cta: #FCFF85;
+    --cta-hover: #d4d63c;
+    --font-principal: 'Roboto', Arial, sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-principal);
+}
+
+body {
+    background: var(--cor-fundo);
+    /* color: var(--cor-texto); */
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5vw;
+    background: var(--cor-fundo);
+}
+
+.logo {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--cor-texto);
+}
+
+nav a {
+    color: var(--cor-texto);
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: background 0.2s, color 0.2s;
+    background: transparent;
+}
+
+nav a:hover {
+    background: var(--cta);
+    color: #000;
+}
+
+.btn-agende {
+    background: var(--cta);
+    color: #000;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-agende:hover {
+    background: var(--cta-hover);
+}
+
+/* HERO */
+.hero {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    text-align: center;
+    padding: 48px 2vw;
+    height: 600px;
+    background: var(--cor-fundo);
+}
+
+.image-bg {
+    max-height: 500px;
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    background: var(--cor-fundo);
+}
+
+.hero > *:not(.image-bg) {
+    position: relative;
+    z-index: 1;
+}
+
+.title-hero {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    color: #fff;
+}
+
+.subtitle-hero {
+    font-size: 2.3rem;
+    margin-bottom: 24px;
+    font-weight: 400;
+    color: #fff;
+}
+
+/* FUNÇÕES */
+section#funcoes {
+    background: var(--cor-fundo);
+    padding: 48px 2vw 32px 2vw;
+    text-align: center;
+}
+
+.text-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: var(--cor-texto);
+}
+
+.text-sub {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: var(--cor-texto);
+}
+
+.text-p {
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+    color: var(--cor-texto);
+}
+
+.linha {
+    display: flex;
+    gap: 18px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+/* VIDEO EXTRA */
+section > video {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: 0;
+    background: var(--cor-fundo);
+    margin: 0;
+    display: block;
+}
+
+/* ESPECIFICAÇÕES - Funções do drone */
+.funcoes-drone {
+    background: var(--cor-fundo);
+    padding: 10px 0;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+}
+
+.box-funcoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1px;
+    max-width: 1000%;
+    width: 100%;
+    height: 500px;
+}
+
+.box-funcoes > div {
+    background: #222;
+    color: var(--cor-texto);
+    padding: 32px 24px;
+    border: 1px solid #111;
+    min-height: 140px;
+    flex: 1 1 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 0.5px;
+    max-width: 33%;
+    box-sizing: border-box;
+}
+
+.box-funcoes h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.box-funcoes p {
+    margin: 0;
+    font-size: 1rem;
+    color: #ccc;
+}
+.box-funcoes > div {
+    transition: 
+        transform 0.25s cubic-bezier(.4,1.5,.5,1), 
+        box-shadow 0.25s, 
+        background 0.25s, 
+        opacity 0.25s;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.box-funcoes > div:hover {
+    transform: scale(1.08);
+    background: var(--cta);
+    color: #000; /* alterado de var(--cor-fundo) para preto */
+    box-shadow: 0 8px 32px rgba(20,174,92,0.18), 0 2px 8px rgba(0,0,0,0.12);
+    z-index: 2;
+}
+
+.box-funcoes:hover > div:not(:hover) {
+    opacity: 0.6;
+    filter: blur(1px);
+}
+
+.depoimentos-drone {
+    padding: 60px 0;
+    text-align: center;
+}
+
+
+.carousel-container {
+    position: relative;
+    max-width: 700px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.carousel-slide {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    transition: opacity 0.5s;
+}
+
+
+.carousel-slide.active {
+    display: flex;
+}
+
+.depoimentos-drone h1 {
+    color: #fff;
+    gap: 16px;
+    padding-bottom: 15px;
+}
+
+.depoimentos-foto {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid var(--cor-texto);
+}
+
+.depoimentos-texto p {
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+.depoimentos-texto h2 {
+font-size: 1rem;
+color: #fff;
+}
+
+
+.carousel-btn {
+background: transparent;
+border: none;
+color: var(--cta);
+font-size: 2rem;
+cursor: pointer;
+position: absolute;
+top: 50%;
+transform: translateY(-50%);
+transition: 0.3s;
+}
+
+
+.carousel-btn:hover {
+color: var(--cta-hover);
+}
+
+
+.prev {
+left: -50px;
+}
+
+
+.next {
+right: -50px;
+}
+
+/* AGENDAMENTO */
+.agendamento-drone {
+    background: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+.agendamento-content {
+    display: flex;
+    gap: 40px;
+    width: 90%;
+    max-width: 1200px;
+}
+
+.agendamento-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    color: var(--cor-texto);
+}
+
+.agendamento-info h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--cor-texto);
+}
+
+.agendamento-info h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+.agendamento-info p {
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+.agendamento-form {
+    flex: 1;
+    background: var(--cor-texto);
+    color: #222;
+    border-radius: 12px;
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    min-width: 320px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+.agendamento-form label {
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    color: #222;
+}
+
+.agendamento-form input {
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 1rem;
+    background: #f7f7f7;
+    color: #222;
+}
+
+.agendamento-form button {
+    background: cornflowerblue;
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 8px;
+    padding: 16px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background 0.2s;
+}
+
+.agendamento-form button:hover {
+    background: rgb(69, 110, 187);
+}
+
+/* Footer */
+footer {
+    background: var(--cor-fundo);
+    color: #888;
+    text-align: center;
+    padding: 16px 0;
+    font-size: 0.9rem;
+    margin-top: 32px;
+}
+
+/* Responsividade aprimorada para mobile */
+@media (max-width: 768px) {
+    header {
+        padding: 14px 4vw;
+    }
+    .logo {
+        font-size: 1.5rem;
+    }
+    nav a {
+        display: none;
+    }
+    nav .btn-agende {
+        display: inline-block;
+    }
+    nav {
+        gap: 0;
+    }
+    .hero {
+        padding: 24px 8px;
+        text-align: center;
+        min-height: 320px;
+    }
+    .title-hero {
+        font-size: 2rem;
+    }
+    .subtitle-hero {
+        font-size: 1.1rem;
+    }
+    .btn-agende {
+        color: #111;
+        box-sizing: border-box;
+        margin-bottom: 12px;
+    }
+    .box-funcoes {
+        flex-direction: column;
+        gap: 18px;
+        height: auto;
+        align-items: center;
+    }
+    .box-funcoes > div {
+        max-width: 95vw;
+        width: 100%;
+        min-width: unset;
+        margin: 0 auto;
+        font-size: 1rem;
+        padding: 20px 10px;
+        border-radius: 8px;
+    }
+    .depoimentos-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+        text-align: center;
+    }
+    .depoimentos-foto {
+        margin: 0 auto 18px auto;
+        width: 140px;
+        height: 140px;
+    }
+    .agendamento-content {
+        flex-direction: column;
+        gap: 18px;
+        align-items: stretch;
+    }
+    .agendamento-form {
+        min-width: unset;
+        width: 100%;
+        padding: 20px 10px;
+    }
+    .agendamento-info {
+        width: 100%;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .title-hero {
+        font-size: 1.4rem;
+    }
+    .subtitle-hero {
+        font-size: 1rem;
+    }
+    .text-title {
+        font-size: 1rem;
+    }
+    .box-funcoes > div {
+        font-size: 0.95rem;
+        padding: 14px 4px;
+    }
+}
